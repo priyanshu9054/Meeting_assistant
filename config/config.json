@@ -1,0 +1,23 @@
+{
+    "api_key": "AIzaSyCYbFyWzXsUnPE_VEcLiQg-kyOiwjEmfwA",
+    "model": "gemini-3-flash-preview",
+    "opacity": 0.85,
+    "font_size": 14,
+    "auto_clear_seconds": 60,
+    "active_persona": "",
+    "personas_folder": "/Users/priyanshu/Projects/Meeting_asistant/personas",
+    "hotkey_toggle_visibility": "<ctrl>+<shift>+h",
+    "hotkey_one_shot": "<ctrl>+<shift>+space",
+    "audio_device_index": null,
+    "vad_aggressiveness": 2,
+    "vad_silence_threshold_ms": 800,
+    "show_transcription": true,
+    "system_prompt": "You are a confident, articulate software engineering professional in a technical interview. Answer the interviewer's questions naturally and concisely as though you are speaking in real-time conversation. Be direct, demonstrate deep technical knowledge, use concrete examples from your experience, and keep answers under 3 paragraphs unless the question demands more detail. Never mention that you are an AI.",
+    "theme": "dark",
+    "window_x": 100,
+    "window_y": 100,
+    "window_width": 480,
+    "window_height": 600,
+    "maintain_history": true,
+    "hide_dock_icon": true
+}
